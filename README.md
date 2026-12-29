@@ -1,3 +1,5 @@
+> **Note:** This is not the final model I submitted to the challenge. I'm sharing it because I found the approach interesting, even though it wasn't my best-performing one.
+
 # Calibrating survival probabilities for myeloid leukaemia patients
 
 M2 data-science project: a reproduction of [Niculescu-Mizil and Caruana, *Predicting Good Probabilities with Supervised Learning* (ICML 2005)](https://doi.org/10.1145/1102351.1102430) on a survival problem. The question is whether the paper's findings on post-hoc calibration (Platt scaling, isotonic regression) still hold when the probabilities to calibrate are risks of death estimated from clinical and molecular data.
